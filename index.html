@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Kopi | Ngopi Dulu</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navbar -->
+    <header class="header">
+        <a href="#" class="logo">
+            <i class="fas fa-mug-hot"></i> KedaiKopi
+        </a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+        <div class="icons">
+            <div class="cart-icon" id="cart-btn">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+            <div class="menu-icon" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+
+        <!-- Shopping Cart Panel -->
+        <div class="cart-panel" id="cart-panel">
+            <div class="cart-header">
+                <h3>Keranjang Belanja</h3>
+                <button id="close-cart"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items will be dynamically added here -->
+                <p class="empty-cart">Keranjang masih kosong.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">Rp 0</span>
+                </div>
+                <button class="checkout-btn" id="checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="content">
+            <h2>Awali Harimu dengan Secangkir <span>Kopi</span></h2>
+            <p>Biji kopi pilihan, diseduh dengan hati. Temukan kenikmatan sejati di setiap tegukan.</p>
+            <a href="#menu" class="btn">Pesan Sekarang</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2 class="heading">Menu <span>Kami</span></h2>
+        <div class="box-container" id="menu-container">
+            <!-- Menu items will be dynamically added via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading"><span>Kontak</span> Kami</h2>
+        <div class="box-container">
+            <!-- Box Telepon -->
+            <div class="contact-box">
+                <div class="icon">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <h3>Telepon</h3>
+                <p>+62 812 3456 7890</p>
+            </div>
+            <!-- Box Email -->
+            <div class="contact-box">
+                <div class="icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Email</h3>
+                <p>hello@kedaikopi.id</p>
+            </div>
+            <!-- Box Lokasi -->
+            <div class="contact-box">
+                <div class="icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Lokasi</h3>
+                <p>Jl. Kopi No. 10, Jakarta</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 KedaiKopi. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
